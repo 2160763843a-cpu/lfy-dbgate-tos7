@@ -151,3 +151,11 @@ cd lfy-dbgate
 - **打包文件许可证**：本仓库中的 TOS 7 打包配置、构建脚本、原创图标与说明文档（`src/`、`build.sh`、`README.md`）采用 **MIT License** 发布，详见 [LICENSE](./LICENSE)。
 - **上游软件许可证**：上游项目 **DbGate**（<https://github.com/dbgate/dbgate>，作者 `Jan Prochazka`）采用 **GNU General Public License v3.0 (GPL-3.0)** 开源，完整未删节的 GNU GPL-3.0 许可证全文附于 [LICENSE](./LICENSE)。
 - **未修改原样分发声明**：本应用仅通过 `docker-compose.yml` 引用 Docker Hub 官方发布的 `dbgate/dbgate:7.4.0` 镜像，未修改或重新编译任何上游 DbGate 源码或二进制文件；对应上游源码可在 <https://github.com/dbgate/dbgate>（tag `v7.4.0`）获取。
+
+## Privacy Policy
+
+Privacy policy (data stored on your NAS, retention, user rights, security
+measures, third-party sharing, deletion channel):
+https://github.com/2160763843a-cpu/lfy-dbgate-tos7/blob/main/PRIVACY.md
+
+Third-party API disclosure: DbGate connects only to databases you configure, sending the queries you run. No other third-party APIs are called.
