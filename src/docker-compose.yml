@@ -1,0 +1,29 @@
+version: "3.8"
+
+services:
+  lfy-dbgate:
+    image: dbgate/dbgate:7.4.0
+    container_name: lfy-dbgate
+    restart: unless-stopped
+    user: "1000:1000"
+    command: ["node", "bundle.js", "--listen-api"]
+    ports:
+      - "18300:3000"
+    volumes:
+      - ./data:/data
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - WORKSPACE_DIR=/data
+      - HOME=/data
+      - USAGE_ANALYTICS=false
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r=>process.exit(r.status===200||r.status===401?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+x-app-meta:
+  web:
+    port: 18300
+    protocol: http

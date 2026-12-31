@@ -1,0 +1,181 @@
+[zh-cn]
+name = "DbGate（社区打包版）"
+auth = "LFY"
+descript = "轻量级自托管 Web 数据库管理与 SQL 客户端工具，支持 MySQL、PostgreSQL、SQL Server、SQLite、DuckDB、MongoDB、Redis、ClickHouse 与 Oracle 等主流数据库，提供表结构浏览、SQL 编辑、数据导入导出与 ER 图可视化，所有连接与查询历史均保存在您的本地 NAS 中。本应用由第三方开发者基于开源项目 DbGate（GPL-3.0）打包，非官方出品。上游项目：https://github.com/dbgate/dbgate"
+release_note = "1. 首次发布 7.4.0，原样引用官方 Docker Hub 多架构 Debian 镜像 dbgate/dbgate:7.4.0（基于 node:22-slim，完整支持 SQLite 与 DuckDB）。</br>2. 默认以非 root 用户（UID/GID 1000:1000）直接运行 node bundle.js --listen-api，持久化挂载 ./data:/data（WORKSPACE_DIR=/data、HOME=/data），关闭遥测 USAGE_ANALYTICS=false，映射端口 18300 并内置 Node /health 健康检查。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine，Web 界面访问地址为 http://<NAS-IP>:18300。安全警告：默认未启用任何身份认证，仅供受信任局域网访问！切勿在未配置 LOGIN 与 PASSWORD（或 PASSWORD_FILE / LOGIN_PASSWORD_<user>，可选 BASIC_AUTH=1）及 HTTPS 反向代理的情况下直接暴露至公网，且切勿硬编码默认密码。"
+
+[zh-hk]
+name = "DbGate（社群打包版）"
+auth = "LFY"
+descript = "輕量級自託管 Web 資料庫管理與 SQL 用戶端工具，支援 MySQL、PostgreSQL、SQL Server、SQLite、DuckDB、MongoDB、Redis、ClickHouse 與 Oracle 等主流資料庫，提供資料表結構瀏覽、SQL 編輯、資料匯入匯出與 ER 圖視覺化，所有連線與查詢記錄均儲存在您的本地 NAS 中。本應用由第三方開發者基於開源專案 DbGate（GPL-3.0）打包，非官方出品。上游專案：https://github.com/dbgate/dbgate"
+release_note = "1. 首次發佈 7.4.0，原樣引用官方 Docker Hub 多架構 Debian 映像 dbgate/dbgate:7.4.0（基於 node:22-slim，完整支援 SQLite 與 DuckDB）。</br>2. 預設以非 root 使用者（UID/GID 1000:1000）直接執行 node bundle.js --listen-api，持久化掛載 ./data:/data（WORKSPACE_DIR=/data、HOME=/data），關閉遙測 USAGE_ANALYTICS=false，對應連接埠 18300 並內建 Node /health 健康檢查。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine，Web 介面存取位址為 http://<NAS-IP>:18300。安全警告：預設未啟用任何身分驗證，僅供受信任區域網路存取！切勿在未設定 LOGIN 與 PASSWORD（或 PASSWORD_FILE / LOGIN_PASSWORD_<user>，可選 BASIC_AUTH=1）及 HTTPS 反向代理的情況下直接暴露至公網，且切勿硬編碼預設密碼。"
+
+[en-us]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[ko-kr]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[ja-jp]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[de-de]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[fr-fr]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[it-it]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[es-es]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[hu-hu]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[pl-pl]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[tr-tr]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[ru-ru]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[pt-pt]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[cs-cz]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[da-dk]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[nl-nl]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[nb-no]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[sv-se]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[el-gr]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[ro-ro]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[th-th]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[vi-vn]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[id-id]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[ar-sa]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
+
+[he-il]
+name = "DbGate (Community)"
+auth = "LFY"
+descript = "A self-hosted web database administration and SQL client tool supporting MySQL, PostgreSQL, SQL Server, SQLite, DuckDB, MongoDB, Redis, ClickHouse, Oracle, and more, with schema browsing, SQL editing, data import/export, and ER diagrams stored on your local NAS. Unofficial third-party package based on the open-source DbGate project (GPL-3.0 License). Upstream: https://github.com/dbgate/dbgate"
+release_note = "1. Initial release 7.4.0, unmodified packaging of the official Docker Hub multi-arch Debian image dbgate/dbgate:7.4.0 (node:22-slim with full SQLite and DuckDB support).</br>2. Runs as non-root user (UID/GID 1000:1000) via direct node bundle.js --listen-api with ./data:/data persistence (WORKSPACE_DIR=/data, HOME=/data), USAGE_ANALYTICS=false, port 18300, and built-in Node /health probe."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (Web UI: http://<NAS-IP>:18300). WARNING: NO authentication is enabled by default (LAN access only). Do NOT expose directly to the public internet without configuring LOGIN + PASSWORD (or PASSWORD_FILE / LOGIN_PASSWORD_<user>, optional BASIC_AUTH=1) and placing it behind an HTTPS reverse proxy. Never hardcode default passwords."
